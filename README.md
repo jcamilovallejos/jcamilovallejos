@@ -1,0 +1,38 @@
+# Hi, I'm Juan Camilo Vallejos 👋
+
+**Backend Engineer** specialized in **Google Cloud Platform**, with 5+ years of experience building high-traffic microservices that process millions of daily transactions for users across Latin America, Europe, and the US. MSc in Software Engineering.
+
+## 🔧 What I do
+
+- Design and operate **microservices architectures** on GCP (Cloud Run, Cloud Run Jobs, Pub/Sub, Eventarc, Cloud Tasks, App Engine)
+- Build **event-driven systems** — migrating legacy Cloud Functions to Eventarc-triggered services reacting to Firestore/Datastore changes
+- Work with **SQL and NoSQL at scale**: Firestore, Datastore, Cloud SQL, Cloud Spanner, PostgreSQL, MySQL, Redis
+- Ship reliable code: **>70% test coverage** (PHPUnit, Mocha, Chai, Sinon), CI/CD pipelines, SonarQube, idempotent design patterns
+- Integrate third-party APIs: **Stripe, PayPal, Twilio, QuickBooks**, webhooks and async processing
+
+## 🛠️ Tech Stack
+
+**Languages:** PHP (Laravel, Lumen) · Node.js · Python · TypeScript · Go · Java
+
+**Cloud (GCP):** Cloud Run · Pub/Sub · Eventarc · Cloud Tasks · Cloud Scheduler · Dataflow · BigQuery · API Gateway · Secret Manager
+
+**Practices:** Microservices · Event-Driven Architecture · REST APIs · OpenAPI/Swagger 2.0 & 3.0 · SOLID · GoF/GRASP patterns · Agile/Scrum
+
+## 💼 Highlights
+
+- Architected and maintain **15 microservices** for a loyalty platform serving millions of users 24/7
+- Migrated critical batch processes from Cloud Functions to **Cloud Run Jobs**, eliminating timeout failures in production
+- Contributed to **Audiomack.com**, a music streaming platform with millions of concurrent users
+- 🏆 **DATOS a la U Award** — Best web software, Colombia's first national open data contest (MinTIC)
+
+## 📌 Note
+
+Most of my production work lives in private repositories (client and company projects under confidentiality agreements). My contribution graph reflects that daily activity.
+
+**Public example:** [linkguard](https://github.com/jcamilovallejos/linkguard) — a URL shortener protected by a distributed rate limiter. Implements a Sliding Window Counter over Redis (atomic via a Lua script, so the limit holds correctly across multiple replicas) behind a hexagonal architecture (`domain` / `usecase` / `adapter`) in Go, with Postgres storage, an OpenAPI 3.0 spec + Swagger UI, and unit tests run with `-race`.
+
+## 📫 Get in touch
+
+- LinkedIn: [linkedin.com/in/jcamilovallejos](https://linkedin.com/in/jcamilovallejos)
+- Email: Juancavdev@gmail.com
+- 📍 Colombia
