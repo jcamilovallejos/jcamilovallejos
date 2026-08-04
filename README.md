@@ -25,11 +25,13 @@
 - Contributed to **Audiomack.com**, a music streaming platform with millions of concurrent users
 - 🏆 **DATOS a la U Award** — Best web software, Colombia's first national open data contest (MinTIC)
 
+## 🚀 Projects
+
+- [linkguard](https://github.com/jcamilovallejos/linkguard) — a URL shortener protected by a distributed rate limiter. Implements a Sliding Window Counter over Redis (atomic via a Lua script, so the limit holds correctly across multiple replicas) behind a hexagonal architecture (`domain` / `usecase` / `adapter`) in Go, with Postgres storage, an OpenAPI 3.0 spec + Swagger UI, and unit tests run with `-race`.
+
 ## 📌 Note
 
 Most of my production work lives in private repositories (client and company projects under confidentiality agreements). My contribution graph reflects that daily activity.
-
-**Public example:** [linkguard](https://github.com/jcamilovallejos/linkguard) — a URL shortener protected by a distributed rate limiter. Implements a Sliding Window Counter over Redis (atomic via a Lua script, so the limit holds correctly across multiple replicas) behind a hexagonal architecture (`domain` / `usecase` / `adapter`) in Go, with Postgres storage, an OpenAPI 3.0 spec + Swagger UI, and unit tests run with `-race`.
 
 ## 📫 Get in touch
 
