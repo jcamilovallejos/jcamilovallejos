@@ -28,6 +28,7 @@
 ## 🚀 Projects
 
 - [linkguard](https://github.com/jcamilovallejos/linkguard) — a URL shortener protected by a distributed rate limiter. Implements a Sliding Window Counter over Redis (atomic via a Lua script, so the limit holds correctly across multiple replicas) behind a hexagonal architecture (`domain` / `usecase` / `adapter`) in Go, with Postgres storage, an OpenAPI 3.0 spec + Swagger UI, and unit tests run with `-race`.
+- [owaspdemo](https://github.com/jcamilovallejos/owaspdemo) — an OWASP Top 10:2025 vulnerability lab: a fullstack app (Go/Gin backend + React/TypeScript frontend) exposing the same endpoints in two live-switchable modes, vulnerable and fixed, covering SQL injection, stored XSS, broken authentication, IDOR, mass assignment, CSRF and missing rate limiting. Each vulnerability ships a red/green test pair proving the exploit and the fix, plus an OpenAPI 3.0 spec + Swagger UI.
 
 ## 📌 Note
 
